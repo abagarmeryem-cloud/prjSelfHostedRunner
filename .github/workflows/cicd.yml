@@ -50,6 +50,6 @@ jobs:
           username: ${{ secrets.SSH_USER }}
           key: ${{ secrets.SSH_KEY }}
           script: |
-            powershell -ExecutionPolicy Bypass -File "C:\Users\chemin\deploy.ps1" `
+            powershell -ExecutionPolicy Bypass -File "C:\Users\nasir\OneDrive\Documents\deploy.ps1" `
               -DockerUser "${{ secrets.DOCKERHUB_USERNAME }}" `
               -DockerToken "${{ secrets.DOCKERHUB_TOKEN }}"
