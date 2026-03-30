@@ -1,7 +1,15 @@
-cd:
+name: CI/CD Docker
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  
   name: Docker Build & Deploy
   runs-on: self-hosted
-  needs: ci
+  
   steps:
     - uses: actions/checkout@v3
 
