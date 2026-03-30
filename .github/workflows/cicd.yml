@@ -30,4 +30,4 @@ jobs:
 
      
       - name: Deploy locally
-        run: powershell -ExecutionPolicy Bypass -File "C:\Users\nasir\OneDrive\Documents\deploy.ps1"
+        run: powershell -ExecutionPolicy Bypass -File ".\deploy.ps1"
