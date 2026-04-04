@@ -27,6 +27,8 @@ jobs:
         run: |
           docker build -t ${{ secrets.DOCKERHUB_USERNAME }}/flask_devops_cd:latest .
           docker push ${{ secrets.DOCKERHUB_USERNAME }}/flask_devops_cd:latest
+
+
           
       - name: Deploy locally
         run: powershell -ExecutionPolicy Bypass -File ".\deploy.ps1"
